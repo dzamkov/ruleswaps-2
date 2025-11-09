@@ -1,0 +1,155 @@
+{
+	"everyone_draws_chosen": "Chose a number, X, between {number A} and {number B}. Everyone draws {cards X}",
+	"you_draw_others_draw": "You draw {cards A}. Everyone else draws {cards B}",
+	"you_and_wealthiest_draw": "You and the wealthiest player each draw {cards A}",
+	"conditional_you_draw": "If {slot condition}, you draw {cards A}. Otherwise, everyone else draws {cards B}",
+	"player_draws": "{slot player} draws {cards A}",
+	
+	"everyone_discard_draw_to": "Everyone may discard any number of cards, then draw until they have {cards A}",
+	"everyone_discard_down_chosen": "Chose a number, X, between {number A} and {number B}. Everyone must discard down to {cards X}",
+	"others_discard_random": "All other players discard {cards A} of your choice (You don't see their cards)",
+
+	"you_discard_draw_same": "You may discard up to {cards A}, then draw the same number of cards",
+	"you_draw_type": "Name a card type and draw until you get {cards 1} of that type (Discard all others drawn)",
+	"you_draft": "Look at the top {cards A} of the deck, take one, and arrange or discard the rest as you wish",
+	"player_take_from_discard": "{slot player} may take a card of their choice from the discard pile",
+	"player_draft": "{slot player} looks at the top {cards A} of the deck, takes one, and arranges or discards the rest as they wish",
+	
+	"player_reveal": "{slot player} must reveal their hand",
+	"conditional_you_look": "If {slot condition}, you look at a chosen player's hand. Otherwise, you must reveal your hand",
+	
+	"player_conditional_draw": "{slot player} draws {cards A} if {slot condition}, or discards {cards B} of your choice otherwise (You don't see their cards)",
+	"player_takes_from_player": "{slot player} looks at {slot player}'s hand and takes a card of their choice",
+	"player_force_perform": "{slot player} looks at {slot player}'s hand and forces them to play a chosen {kind action}",
+	"conditional_player_discard_type": "Name a card type. If {slot condition}, {slot player} must reveal their hand and discard all cards of that type. Otherwise, you do",
+	
+	"everyone_gains": "Everyone gains {coins A}",
+	"everyone_gains_chosen": "Chose a number, X, between {number A} and {number B}. Everyone gains {coins X}",
+	"you_gain_others_gain": "You gain {coins A}. Everyone else gains {coins B}",
+	"conditional_you_gain": "If {slot condition}, you gain {coins A}. Otherwise, everyone else gains {coins B}",
+	"player_gains": "{slot player} gains {coins A}",
+	
+	"player_pays_player": "{slot player} gives {coins A} to {slot player}",
+	"player_conditional_gain_or_lose": "{slot player} gains {coins A} if {slot condition}, or loses {coins B} otherwise",
+	
+	"everyone_gives_cards_or_coins": "Everyone gives {cards A} or {coins B} to {slot player}",
+	"everyone_sells": "Everyone may discard any number of {cards} for {coins A} each",
+	
+	"you_propose_revision": "You may propose a revision to the constitution, to be accepted if {slot condition} (Remove a contiguous set of one or more cards, replacing it with one or more cards from your hand)",
+	"you_propose_addition": "You may make an addition to the constitution (Insert one or more cards from your hand to the left of any card in the constitution)",
+	"you_propose_replacement": "You may replace one card in the constitution",
+	"you_propose_rearrangement": "You may propose a rearrangement of 2 lines in the constitution, to be accepted if {slot condition} (Cards may be moved arbitrarily, but not added or removed)",
+	
+	"you_perform_many": "You may play however many {kind action}s you wish",
+	"you_perform_return": "You may play an {kind action}. If {slot condition}, return the played cards to your hand (This card, and the {kind condition} do not return)",
+	"player_perform_return": "{slot player} may play an {kind action} without discarding played cards",
+	"player_perform_forced": "{slot player} must play an {kind action}, or discard down to {cards A}",
+	"you_perform_random": "Play an {kind action} from the deck (Draw until you find an {kind action} and enough cards to fill all slots. Each slot is filled using the first drawn card of the appropriate type. Discard the rest of the cards)",
+
+	"conditional_do_repeat": "If {slot condition}, do {slot action} twice. Otherwise, do it just once",
+	"conditional_do_multiple": "If {slot condition}, do {slot action} {number A} times",
+	"conditional_do_until_fail": "If {slot condition}, do {slot action}. Repeat up to {number A} times, or until failure",
+	"conditional_everyone_does": "If {slot condition}, everyone does {slot action} (You decide the order)",
+	"do_then_do": "Do {slot action}, then {slot action}",
+	"do_stoppable": "Do {slot action}. You may stop it at any time",
+	"player_does_twice": "{slot player} does {slot action} twice",
+	"player_does_no_loss": "{slot player} does {slot action}. If they would lose {cards} or {coins}, they don't",
+	"player_does_veto": "{slot player} does {slot action}. They may change the outcome of one {kind condition} or {kind player} card",
+	"player_does_puppet": "{slot player} does {slot action}. You make all decisions for them (You don't see their cards. You may not make decisions that require cards to be of a certain type)",
+	
+	"interrupt": "Do {slot action} [You may play this at any time. If this is revealed, you must play it, or discard down to {cards A}]",
+	"conditional_stop": "If {slot condition}, stop everything and skip to the start of \"Judgement of Victory\"",
+	"you_trade_player": "You may trade with another player (Any combination of {cards} and {coins} may be exchanged)",
+	"you_donate": "You may give away as many {cards} or {coins} as you wish (You decide who, if anyone, they go to. You may put cards in the discard pile or on top of the deck)",
+	"you_have_challenge": "You have {coins A}. If anyone plays a {kind condition} that passes, you lose all of your {coins} (Each player has one attempt. You decide the order)",
+	"you_discard_challenge": "You discard all of your {cards} and lose all of your {coins}. You may play an {kind action} using cards from the discard pile",
+
+	"always": "Always [Whenever you reveal this, lose {coins A}]",
+	"never": "Never [When a {kind condition} passes, discard this to force it to fail. If this is revealed without being played, discard it]",
+	
+	"draw_is_condition": "You draw a card, and it is a {kind condition} card (keep it regardless)",
+	"draw_is_player": "You draw a card, and it is a {kind player} card (keep it regardless)",
+	
+	"in_constitution": "This is in the constitution",
+	"used_with_others": "This is used alongside at least {number A} other cards",
+	
+	"player_decides": "{slot player} decides. Anyone may offer {coins} and {cards} to sway their decision",
+	"wealthiest_decides": "Wealthiest player decides. Anyone may offer {coins} and {cards} to sway their decision",
+	"other_decides": "Another player decides (You choose who)",
+	"you_and_speaker_agree": "You and the Speaker agree",
+
+	"not_gain_coins_and": "You may gain {coins A}. This passes if you decide not to and {slot condition}",
+	"not_draw_cards_and": "You may draw {cards A}. This passes if you decide not to and {slot condition}",
+	"veto_x": "{slot condition} and no one reveals a card with this symbol: {symbol X}",
+	"veto_y": "{slot condition} and no one reveals a card with this symbol: {symbol Y}",
+	"veto_z": "{slot condition} and no one reveals a card with this symbol: {symbol Z}",
+
+	"lock": "{slot condition} [If this card is in the constitution, and you remove any card on the same line, you lose all of your {coins}]",
+	"use_discard": "{slot condition}. Until this is resolved, you may use cards from the discard pile as if they were in your hand",
+
+	"or": "{slot condition} or {slot condition} [When a {kind condition} fails, discard this to retry with another {kind condition} from your hand]",
+	"multiple_attempts": "{slot condition} passes within {number A} attempts",
+	"someone_satisfies": "Someone satisfies {slot condition} (You decide the order to check players)",
+	"has_no_effect": "{slot action} has no effect (Do the action. If any {cards} or {coins} were moved, this fails)",
+	
+	"you_are": "You are {slot player}",
+	"neighbors": "{slot player} neighbors {slot player}",
+	
+	"majority_vote": "Majority vote",
+	"wealth_weighted_vote": "Wealth-weighted vote",
+	"payment_weighted_vote": "Payment-weighted vote (Everyone secretly selects an outcome and an amount of {coins} to pay toward it. You lose your payment regardless of the result)",
+	"offer_weighted_vote": "Offer-weighted vote (Everyone secretly selects an outcome and offers an amount of {coins} toward it. Players who get their desired outcome must pay their offered amount)",
+	
+	"you_pay": "You pay {coins A}",
+	"you_pay_to_speaker": "You give {coins A} to the Speaker (Fails if you are the Speaker)",
+	"you_discard": "You discard {cards A}",
+	"you_give_to_speaker": "You give {cards A} to the Speaker (Fails if you are the Speaker)",
+	"you_reveal": "You reveal your hand",
+	"you_guess": "You correctly guess the number of {kind action} cards in {slot player}'s hand (They must reveal their hand)",
+	"you_have_multiple": "The number of {coins} you have is a multiple of {number A}",
+	
+	"anyone_reveals_x": "Anyone reveals a card with this symbol: {symbol X}",
+	"anyone_reveals_y": "Anyone reveals a card with this symbol: {symbol Y}",
+	"anyone_reveals_z": "Anyone reveals a card with this symbol: {symbol Z}",
+	"anyone_reveals_conditions": "Anyone reveals {number A} {kind condition} cards",
+	"anyone_reveals_players": "Anyone reveals {number A} {kind player} cards",
+	"anyone_wealthy_agrees": "Anyone with at least {coins A} agrees",
+	
+	"you": "You",
+	"your_neighbor": "Your neighbor (You decide which)",
+	"speaker": "The Speaker",
+	
+	"player_fewest_cards": "Whoever has the fewest cards",
+	"player_most_cards": "Whoever has the most cards",
+
+	"you_or_poorer": "You, or a player you choose with less {coins} than you",
+	
+	"first_draws_condition": "First player to draw a {kind condition} card (Each player, starting from the Speaker, draws {cards 1} until a {kind condition} card is drawn)",
+	"first_satisfies": "First player who satisfies {slot condition}",
+	"first_agrees": "First player who agrees (You decide the order to consult players. Resolves to you if and only if no one agrees)",
+	"wealthiest_agrees": "Wealthiest player who agrees (or the poorest player if no one agrees)",
+	
+	"players_left": "The player to the left of {slot player} [After a {kind player} card resolves to a player, discard this to switch to the player on their left. If this is revealed without being played, discard it]",
+	"players_right": "The player to the right of {slot player} [After a {kind player} card resolves to a player, discard this to switch to the player to their right. If this is revealed without being played, discard it]",
+	"players_neighbor": "{slot player}'s neighbor (You decide which)",
+	
+	"wealthiest_chooses": "Wealthiest player chooses. Anyone may offer {coins} and {cards} to sway their decision",
+	"player_chooses": "{slot player} chooses. Anyone may offer {coins} and {cards} to sway their decision",
+	"other_chooses": "Another player chooses (You decide who)",
+	"conditional_you_choose": "If {slot condition}, you choose another player. Otherwise, you",
+	"you_choose_conditional": "Choose another player. If {slot condition}, them. Otherwise, they choose someone else (Possibly you)",
+	"bounce": "Choose a player. They chose another player, and so on. This resolves to the last player to be chosen (Players can't be chosen more than once. You may start by choosing yourself)",
+	
+	"offers_most_cards": "Whoever offers to discard the most {cards} (In secret, everyone selects a set of cards to discard. Only the chosen player actually discards them)",
+	"offers_most_coins": "Whoever offers to pay the most {coins} (In secret, everyone selects an amount of {coins} to pay. Only the chosen player actually pays)",
+	"offers_most_coins_to_you": "Whoever offers to give the most {coins} to you (In secret, all other players select an amount of {coins} to give you. Once revealed, only the chosen player actually pays)",
+	"pays_most_coins": "Whoever pays the most {coins} (In secret, everyone selects an amount of {coins} to pay. Once revealed, everyone pays, regardless of the outcome)",
+	"pays_most_coins_to_you": "Whoever pays the most {coins} to you (In secret, all other players select an amount of {coins} to give you. Once revealed, everyone pays, regardless of the outcome)",
+
+	"first_reveals_x": "First player to reveal a card with this symbol: {symbol X}",
+	"first_reveals_y": "First player to reveal a card with this symbol: {symbol Y}",
+	"first_reveals_z": "First player to reveal a card with this symbol: {symbol Z}",
+	"reveals_most_actions": "Whoever reveals the most {kind action} cards",
+	"reveals_most_conditions": "Whoever reveals the most {kind condition} cards",
+	"reveals_most_players": "Whoever reveals the most {kind player} cards"
+}

@@ -1,0 +1,749 @@
+{
+	"everyone_draws_chosen": {
+		"count": 2,
+		"kind": "action",
+		"slots": [],
+		"consts": [1, 4]
+	},
+	"you_draw_others_draw": {
+		"count": 2,
+		"kind": "action",
+		"slots": [],
+		"consts": [2, 1]
+	},
+	"you_and_wealthiest_draw": {
+		"count": 2,
+		"kind": "action",
+		"slots": [],
+		"consts": [2]
+	},
+	"conditional_you_draw": {
+		"count": 2,
+		"kind": "action",
+		"slots": ["condition"],
+		"consts": [4, 2]
+	},
+	"player_draws": {
+		"count": 2,
+		"kind": "action",
+		"slots": ["player"],
+		"consts": [3]
+	},
+	"everyone_discard_draw_to": {
+		"count": 2,
+		"kind": "action",
+		"slots": [],
+		"consts": [8]
+	},
+	"everyone_discard_down_chosen": {
+		"count": 4,
+		"kind": "action",
+		"slots": [],
+		"consts": [2, 12]
+	},
+	"others_discard_random": {
+		"count": 2,
+		"kind": "action",
+		"slots": [],
+		"consts": [1]
+	},
+	"you_discard_draw_same": {
+		"count": 1,
+		"kind": "action",
+		"slots": [],
+		"consts": [3]
+	},
+	"you_draw_type": {
+		"count": 2,
+		"kind": "action",
+		"slots": [],
+		"consts": []
+	},
+	"you_draft": {
+		"count": 2,
+		"kind": "action",
+		"slots": [],
+		"consts": [3]
+	},
+	"player_take_from_discard": {
+		"count": 3,
+		"kind": "action",
+		"slots": ["player"],
+		"consts": []
+	},
+	"player_draft": {
+		"count": 2,
+		"kind": "action",
+		"slots": ["player"],
+		"consts": [6]
+	},
+	"player_reveal": {
+		"count": 2,
+		"kind": "action",
+		"slots": ["player"],
+		"consts": []
+	},
+	"conditional_you_look": {
+		"count": 1,
+		"kind": "action",
+		"slots": ["condition"],
+		"consts": []
+	},
+	"player_conditional_draw": {
+		"count": 2,
+		"kind": "action",
+		"slots": ["player", "condition"],
+		"consts": [6, 3]
+	},
+	"player_takes_from_player": {
+		"count": 2,
+		"kind": "action",
+		"slots": ["player", "player"],
+		"consts": []
+	},
+	"player_force_perform": {
+		"count": 1,
+		"kind": "action",
+		"slots": ["player", "player"],
+		"consts": []
+	},
+	"conditional_player_discard_type": {
+		"count": 2,
+		"kind": "action",
+		"slots": ["condition", "player"],
+		"consts": []
+	},
+	"everyone_gains": {
+		"count": 1,
+		"kind": "action",
+		"slots": [],
+		"consts": [10]
+	},
+	"everyone_gains_chosen": {
+		"count": 1,
+		"kind": "action",
+		"slots": [],
+		"consts": [1, 20]
+	},
+	"you_gain_others_gain": {
+		"count": 2,
+		"kind": "action",
+		"slots": [],
+		"consts": [10, 5]
+	},
+	"conditional_you_gain": {
+		"count": 3,
+		"kind": "action",
+		"slots": ["condition"],
+		"consts": [20, 10]
+	},
+	"player_gains": {
+		"count": 2,
+		"kind": "action",
+		"slots": ["player"],
+		"consts": [15]
+	},
+	"player_pays_player": {
+		"count": 1,
+		"kind": "action",
+		"slots": ["player", "player"],
+		"consts": [20]
+	},
+	"player_conditional_gain_or_lose": {
+		"count": 2,
+		"kind": "action",
+		"slots": ["player", "condition"],
+		"consts": [30, 15]
+	},
+	"everyone_gives_cards_or_coins": {
+		"count": 2,
+		"kind": "action",
+		"slots": ["player"],
+		"consts": [1, 5]
+	},
+	"everyone_sells": {
+		"count": 2,
+		"kind": "action",
+		"slots": [],
+		"consts": [5]
+	},
+	"you_propose_revision": {
+		"count": 3,
+		"kind": "action",
+		"slots": ["condition"],
+		"consts": []
+	},
+	"you_propose_addition": {
+		"count": 2,
+		"kind": "action",
+		"slots": [],
+		"consts": []
+	},
+	"you_propose_replacement": {
+		"count": 3,
+		"kind": "action",
+		"slots": [],
+		"consts": []
+	},
+	"you_propose_rearrangement": {
+		"count": 2,
+		"kind": "action",
+		"slots": ["condition"],
+		"consts": []
+	},
+	"you_perform_many": {
+		"count": 1,
+		"kind": "action",
+		"slots": [],
+		"consts": []
+	},
+	"you_perform_return": {
+		"count": 2,
+		"kind": "action",
+		"slots": ["condition"],
+		"consts": []
+	},
+	"player_perform_return": {
+		"count": 1,
+		"kind": "action",
+		"slots": ["player"],
+		"consts": []
+	},
+	"player_perform_forced": {
+		"count": 2,
+		"kind": "action",
+		"slots": ["player"],
+		"consts": [3]
+	},
+	"you_perform_random": {
+		"count": 2,
+		"kind": "action",
+		"slots": [],
+		"consts": []
+	},
+	"conditional_do_repeat": {
+		"count": 3,
+		"kind": "action",
+		"slots": ["condition", "action"],
+		"consts": []
+	},
+	"conditional_do_multiple": {
+		"count": 2,
+		"kind": "action",
+		"slots": ["condition", "action"],
+		"consts": [3]
+	},
+	"conditional_do_until_fail": {
+		"count": 1,
+		"kind": "action",
+		"slots": ["condition", "action"],
+		"consts": [4]
+	},
+	"conditional_everyone_does": {
+		"count": 1,
+		"kind": "action",
+		"slots": ["condition", "action"],
+		"consts": []
+	},
+	"do_then_do": {
+		"count": 2,
+		"kind": "action",
+		"slots": ["action", "action"],
+		"consts": []
+	},
+	"do_stoppable": {
+		"count": 1,
+		"kind": "action",
+		"slots": ["action"],
+		"consts": []
+	},
+	"player_does_twice": {
+		"count": 2,
+		"kind": "action",
+		"slots": ["player", "action"],
+		"consts": []
+	},
+	"player_does_no_loss": {
+		"count": 1,
+		"kind": "action",
+		"slots": ["player", "action"],
+		"consts": []
+	},
+	"player_does_veto": {
+		"count": 1,
+		"kind": "action",
+		"slots": ["player", "action"],
+		"consts": []
+	},
+	"player_does_puppet": {
+		"count": 1,
+		"kind": "action",
+		"slots": ["player", "action"],
+		"consts": []
+	},
+	"interrupt": {
+		"count": 3,
+		"kind": "action",
+		"slots": ["action"],
+		"consts": [3]
+	},
+	"conditional_stop": {
+		"count": 1,
+		"kind": "action",
+		"slots": ["condition"],
+		"consts": []
+	},
+	"you_trade_player": {
+		"count": 2,
+		"kind": "action",
+		"slots": [],
+		"consts": []
+	},
+	"you_donate": {
+		"count": 1,
+		"kind": "action",
+		"slots": [],
+		"consts": []
+	},
+	"you_have_challenge": {
+		"count": 1,
+		"kind": "action",
+		"slots": [],
+		"consts": [99]
+	},
+	"you_discard_challenge": {
+		"count": 1,
+		"kind": "action",
+		"slots": [],
+		"consts": []
+	},
+	"always": {
+		"count": 3,
+		"kind": "condition",
+		"slots": [],
+		"consts": [10]
+	},
+	"never": {
+		"count": 3,
+		"kind": "condition",
+		"slots": [],
+		"consts": []
+	},
+	"draw_is_condition": {
+		"count": 2,
+		"kind": "condition",
+		"slots": [],
+		"consts": []
+	},
+	"draw_is_player": {
+		"count": 1,
+		"kind": "condition",
+		"slots": [],
+		"consts": []
+	},
+	"in_constitution": {
+		"count": 1,
+		"kind": "condition",
+		"slots": [],
+		"consts": []
+	},
+	"used_with_others": {
+		"count": 1,
+		"kind": "condition",
+		"slots": [],
+		"consts": [3]
+	},
+	"player_decides": {
+		"count": 2,
+		"kind": "condition",
+		"slots": ["player"],
+		"consts": []
+	},
+	"wealthiest_decides": {
+		"count": 1,
+		"kind": "condition",
+		"slots": [],
+		"consts": []
+	},
+	"other_decides": {
+		"count": 1,
+		"kind": "condition",
+		"slots": [],
+		"consts": []
+	},
+	"you_and_speaker_agree": {
+		"count": 1,
+		"kind": "condition",
+		"slots": [],
+		"consts": []
+	},
+	"not_gain_coins_and": {
+		"count": 1,
+		"kind": "condition",
+		"slots": ["condition"],
+		"consts": [15]
+	},
+	"not_draw_cards_and": {
+		"count": 1,
+		"kind": "condition",
+		"slots": ["condition"],
+		"consts": [3]
+	},
+	"veto_x": {
+		"count": 1,
+		"kind": "condition",
+		"slots": ["condition"],
+		"consts": [],
+		"symbol": "x"
+	},
+	"veto_y": {
+		"count": 1,
+		"kind": "condition",
+		"slots": ["condition"],
+		"consts": [],
+		"symbol": "y"
+	},
+	"veto_z": {
+		"count": 1,
+		"kind": "condition",
+		"slots": ["condition"],
+		"consts": [],
+		"symbol": "z"
+	},
+	"lock": {
+		"count": 2,
+		"kind": "condition",
+		"slots": ["condition"],
+		"consts": []
+	},
+	"use_discard": {
+		"count": 1,
+		"kind": "condition",
+		"slots": ["condition"],
+		"consts": []
+	},
+	"or": {
+		"count": 2,
+		"kind": "condition",
+		"slots": ["condition", "condition"],
+		"consts": []
+	},
+	"multiple_attempts": {
+		"count": 2,
+		"kind": "condition",
+		"slots": ["condition"],
+		"consts": [3]
+	},
+	"someone_satisfies": {
+		"count": 1,
+		"kind": "condition",
+		"slots": ["condition"],
+		"consts": []
+	},
+	"has_no_effect": {
+		"count": 1,
+		"kind": "condition",
+		"slots": ["action"],
+		"consts": []
+	},
+	"you_are": {
+		"count": 2,
+		"kind": "condition",
+		"slots": ["player"],
+		"consts": []
+	},
+	"neighbors": {
+		"count": 1,
+		"kind": "condition",
+		"slots": ["player", "player"],
+		"consts": []
+	},
+	"majority_vote": {
+		"count": 1,
+		"kind": "condition",
+		"slots": [],
+		"consts": []
+	},
+	"wealth_weighted_vote": {
+		"count": 1,
+		"kind": "condition",
+		"slots": [],
+		"consts": []
+	},
+	"payment_weighted_vote": {
+		"count": 2,
+		"kind": "condition",
+		"slots": [],
+		"consts": []
+	},
+	"offer_weighted_vote": {
+		"count": 3,
+		"kind": "condition",
+		"slots": [],
+		"consts": []
+	},
+	"you_pay": {
+		"count": 2,
+		"kind": "condition",
+		"slots": [],
+		"consts": [10]
+	},
+	"you_pay_to_speaker": {
+		"count": 1,
+		"kind": "condition",
+		"slots": [],
+		"consts": [10]
+	},
+	"you_discard": {
+		"count": 3,
+		"kind": "condition",
+		"slots": [],
+		"consts": [2]
+	},
+	"you_give_to_speaker": {
+		"count": 1,
+		"kind": "condition",
+		"slots": [],
+		"consts": [2]
+	},
+	"you_reveal": {
+		"count": 1,
+		"kind": "condition",
+		"slots": [],
+		"consts": []
+	},
+	"you_guess": {
+		"count": 1,
+		"kind": "condition",
+		"slots": ["player"],
+		"consts": []
+	},
+	"you_have_multiple": {
+		"count": 2,
+		"kind": "condition",
+		"slots": [],
+		"consts": [7]
+	},
+	"anyone_reveals_x": {
+		"count": 3,
+		"kind": "condition",
+		"slots": [],
+		"consts": [],
+		"symbol": "x"
+	},
+	"anyone_reveals_y": {
+		"count": 3,
+		"kind": "condition",
+		"slots": [],
+		"consts": [],
+		"symbol": "y"
+	},
+	"anyone_reveals_z": {
+		"count": 3,
+		"kind": "condition",
+		"slots": [],
+		"consts": [],
+		"symbol": "z"
+	},
+	"anyone_reveals_conditions": {
+		"count": 2,
+		"kind": "condition",
+		"slots": [],
+		"consts": [5]
+	},
+	"anyone_reveals_players": {
+		"count": 2,
+		"kind": "condition",
+		"slots": [],
+		"consts": [5]
+	},
+	"anyone_wealthy_agrees": {
+		"count": 2,
+		"kind": "condition",
+		"slots": [],
+		"consts": [50]
+	},
+	"you": {
+		"count": 2,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"your_neighbor": {
+		"count": 2,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"speaker": {
+		"count": 1,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"player_fewest_cards": {
+		"count": 1,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"player_most_cards": {
+		"count": 2,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"you_or_poorer": {
+		"count": 3,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"first_draws_condition": {
+		"count": 1,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"first_satisfies": {
+		"count": 3,
+		"kind": "player",
+		"slots": ["condition"],
+		"consts": []
+	},
+	"first_agrees": {
+		"count": 2,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"wealthiest_agrees": {
+		"count": 2,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"players_left": {
+		"count": 2,
+		"kind": "player",
+		"slots": ["player"],
+		"consts": []
+	},
+	"players_right": {
+		"count": 2,
+		"kind": "player",
+		"slots": ["player"],
+		"consts": []
+	},
+	"players_neighbor": {
+		"count": 2,
+		"kind": "player",
+		"slots": ["player"],
+		"consts": []
+	},
+	"wealthiest_chooses": {
+		"count": 2,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"player_chooses": {
+		"count": 2,
+		"kind": "player",
+		"slots": ["player"],
+		"consts": []
+	},
+	"other_chooses": {
+		"count": 1,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"conditional_you_choose": {
+		"count": 2,
+		"kind": "player",
+		"slots": ["condition"],
+		"consts": []
+	},
+	"you_choose_conditional": {
+		"count": 2,
+		"kind": "player",
+		"slots": ["condition"],
+		"consts": []
+	},
+	"bounce": {
+		"count": 1,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"offers_most_cards": {
+		"count": 2,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"offers_most_coins": {
+		"count": 3,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"offers_most_coins_to_you": {
+		"count": 1,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"pays_most_coins": {
+		"count": 1,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"pays_most_coins_to_you": {
+		"count": 1,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"first_reveals_x": {
+		"count": 2,
+		"kind": "player",
+		"slots": [],
+		"consts": [],
+		"symbol": "x"
+	},
+	"first_reveals_y": {
+		"count": 2,
+		"kind": "player",
+		"slots": [],
+		"consts": [],
+		"symbol": "y"
+	},
+	"first_reveals_z": {
+		"count": 2,
+		"kind": "player",
+		"slots": [],
+		"consts": [],
+		"symbol": "z"
+	},
+	"reveals_most_actions": {
+		"count": 3,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"reveals_most_conditions": {
+		"count": 3,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	},
+	"reveals_most_players": {
+		"count": 3,
+		"kind": "player",
+		"slots": [],
+		"consts": []
+	}
+}
