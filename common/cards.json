@@ -18,7 +18,7 @@
 		"consts": [2]
 	},
 	"conditional_you_draw": {
-		"count": 2,
+		"count": 3,
 		"kind": "action",
 		"slots": ["condition"],
 		"consts": [4, 2]
@@ -29,26 +29,14 @@
 		"slots": ["player"],
 		"consts": [3]
 	},
-	"everyone_discard_draw_to": {
-		"count": 2,
-		"kind": "action",
-		"slots": [],
-		"consts": [8]
-	},
-	"everyone_discard_down_chosen": {
-		"count": 4,
-		"kind": "action",
-		"slots": [],
-		"consts": [2, 12]
-	},
 	"others_discard_random": {
-		"count": 2,
+		"count": 3,
 		"kind": "action",
 		"slots": [],
 		"consts": [1]
 	},
 	"you_discard_draw_same": {
-		"count": 1,
+		"count": 2,
 		"kind": "action",
 		"slots": [],
 		"consts": [3]
@@ -78,7 +66,7 @@
 		"consts": [6]
 	},
 	"player_reveal": {
-		"count": 2,
+		"count": 3,
 		"kind": "action",
 		"slots": ["player"],
 		"consts": []
@@ -90,7 +78,7 @@
 		"consts": []
 	},
 	"player_conditional_draw": {
-		"count": 2,
+		"count": 3,
 		"kind": "action",
 		"slots": ["player", "condition"],
 		"consts": [6, 3]
@@ -108,7 +96,7 @@
 		"consts": []
 	},
 	"conditional_player_discard_type": {
-		"count": 2,
+		"count": 3,
 		"kind": "action",
 		"slots": ["condition", "player"],
 		"consts": []
@@ -156,16 +144,22 @@
 		"consts": [30, 15]
 	},
 	"everyone_gives_cards_or_coins": {
-		"count": 2,
+		"count": 3,
 		"kind": "action",
 		"slots": ["player"],
 		"consts": [1, 5]
 	},
-	"everyone_sells": {
+	"you_buy_others_buy": {
 		"count": 2,
 		"kind": "action",
 		"slots": [],
-		"consts": [5]
+		"consts": [4, 5]
+	},
+	"you_buy_others_buy_discard": {
+		"count": 1,
+		"kind": "action",
+		"slots": [],
+		"consts": [15, 20]
 	},
 	"you_propose_revision": {
 		"count": 3,
@@ -195,12 +189,6 @@
 		"count": 1,
 		"kind": "action",
 		"slots": [],
-		"consts": []
-	},
-	"you_perform_return": {
-		"count": 2,
-		"kind": "action",
-		"slots": ["condition"],
 		"consts": []
 	},
 	"player_perform_return": {
@@ -309,7 +297,7 @@
 		"count": 1,
 		"kind": "action",
 		"slots": [],
-		"consts": [99]
+		"consts": [75]
 	},
 	"you_discard_challenge": {
 		"count": 1,
@@ -411,7 +399,7 @@
 		"symbol": "z"
 	},
 	"lock": {
-		"count": 2,
+		"count": 3,
 		"kind": "condition",
 		"slots": ["condition"],
 		"consts": []
@@ -450,12 +438,6 @@
 		"count": 2,
 		"kind": "condition",
 		"slots": ["player"],
-		"consts": []
-	},
-	"neighbors": {
-		"count": 1,
-		"kind": "condition",
-		"slots": ["player", "player"],
 		"consts": []
 	},
 	"majority_vote": {
@@ -582,12 +564,6 @@
 		"consts": []
 	},
 	"player_fewest_cards": {
-		"count": 1,
-		"kind": "player",
-		"slots": [],
-		"consts": []
-	},
-	"player_most_cards": {
 		"count": 2,
 		"kind": "player",
 		"slots": [],
@@ -600,13 +576,13 @@
 		"consts": []
 	},
 	"first_draws_condition": {
-		"count": 1,
+		"count": 2,
 		"kind": "player",
 		"slots": [],
 		"consts": []
 	},
 	"first_satisfies": {
-		"count": 3,
+		"count": 2,
 		"kind": "player",
 		"slots": ["condition"],
 		"consts": []
@@ -660,7 +636,7 @@
 		"consts": []
 	},
 	"conditional_you_choose": {
-		"count": 2,
+		"count": 3,
 		"kind": "player",
 		"slots": ["condition"],
 		"consts": []

@@ -28,9 +28,9 @@
 			</p>
 			<p>
 				A player will <b>win</b> immediately if they draw the last <CardIcon
-				/> from the deck or if, at any point, they possess <CoinIcon
+				/> from the deck or if they possess <CoinIcon
 					amount={100}
-				/>
+				/> at any point
 			</p>
 			<hr />
 			<h2>1. Election of the Speaker</h2>
@@ -38,7 +38,7 @@
 				The previous Speaker shall select a new Speaker according to <b
 					>Line A</b
 				>. This player becomes the Speaker for the remainder of the
-				round.
+				round
 			</p>
 			<p class="line">
 				<b>Line A:</b>
@@ -79,9 +79,13 @@
 					to determine whether the revision is accepted. If so, the revision
 					takes effect and you gain <CoinIcon amount={5} /> for each
 					<CardIcon /> added. Otherwise, the Constitution is reverted and
-					your cards are returned to you.
+					your cards are returned to you
 				</li>
 			</ul>
+			<p>
+				Players must discard down to <CardIcon amount={10} /> at the end
+				of their turn
+			</p>
 			<p class="line">
 				<b>Line D:</b>
 				<TextSlot kind={CardKind.Condition} />
@@ -89,25 +93,20 @@
 			<hr />
 			<h2>4. Judgment of Victory</h2>
 			<p>
-				The Speaker shall evaluate <b>Line E</b> to determine whether a
-				Nominee will be selected this round. If so, the Speaker shall
-				select the Nominee according to
-				<b>Line F</b>. Finally, the Nominee evaluates <b>Line G</b>. If
-				this is satisfied, they are declared the <b>winner</b>.
+				The Speaker may chose to select a Nominee according to <b
+					>Line E</b
+				>. If it is round 6 or later, they must do so. Once selected,
+				the Nominee evaluates <b>Line F</b>. If this is satisfied, they
+				are declared the <b>winner</b>. On round 10, the Nominee
+				<b>wins</b> automatically
 			</p>
 			<p class="line">
-				<b>Line E:</b> It is round 6 or later, or <TextSlot
-					kind={CardKind.Condition}
-				/>
-			</p>
-			<p class="line">
-				<b>Line F:</b>
+				<b>Line E:</b>
 				<TextSlot kind={CardKind.Player} />
 			</p>
 			<p class="line">
-				<b>Line G:</b> It is round 10 or later, or <TextSlot
-					kind={CardKind.Condition}
-				/>
+				<b>Line F:</b>
+				<TextSlot kind={CardKind.Condition} />
 			</p>
 		</div>
 	</div>

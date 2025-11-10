@@ -5,8 +5,6 @@
 	"conditional_you_draw": "If {slot condition}, you draw {cards A}. Otherwise, everyone else draws {cards B}",
 	"player_draws": "{slot player} draws {cards A}",
 	
-	"everyone_discard_draw_to": "Everyone may discard any number of cards, then draw until they have {cards A}",
-	"everyone_discard_down_chosen": "Chose a number, X, between {number A} and {number B}. Everyone must discard down to {cards X}",
 	"others_discard_random": "All other players discard {cards A} of your choice (You don't see their cards)",
 
 	"you_discard_draw_same": "You may discard up to {cards A}, then draw the same number of cards",
@@ -20,7 +18,7 @@
 	
 	"player_conditional_draw": "{slot player} draws {cards A} if {slot condition}, or discards {cards B} of your choice otherwise (You don't see their cards)",
 	"player_takes_from_player": "{slot player} looks at {slot player}'s hand and takes a card of their choice",
-	"player_force_perform": "{slot player} looks at {slot player}'s hand and forces them to play a chosen {kind action}",
+	"player_force_perform": "{slot player} looks at {slot player}'s hand and may force them to play a chosen {kind action}",
 	"conditional_player_discard_type": "Name a card type. If {slot condition}, {slot player} must reveal their hand and discard all cards of that type. Otherwise, you do",
 	
 	"everyone_gains": "Everyone gains {coins A}",
@@ -33,15 +31,15 @@
 	"player_conditional_gain_or_lose": "{slot player} gains {coins A} if {slot condition}, or loses {coins B} otherwise",
 	
 	"everyone_gives_cards_or_coins": "Everyone gives {cards A} or {coins B} to {slot player}",
-	"everyone_sells": "Everyone may discard any number of {cards} for {coins A} each",
+	"you_buy_others_buy": "You may buy {cards} for {coins A} each. Everyone else may buy them for {coins B} each (Bought cards are drawn from the deck)",
+	"you_buy_others_buy_discard": "You may buy {cards} from the discard pile for {coins A} each. Everyone else may buy them for {coins B} each",
 	
-	"you_propose_revision": "You may propose a revision to the constitution, to be accepted if {slot condition} (Remove a contiguous set of one or more cards, replacing it with one or more cards from your hand)",
+	"you_propose_revision": "You may propose a revision to the constitution, to be accepted if {slot condition}",
 	"you_propose_addition": "You may make an addition to the constitution (Insert one or more cards from your hand to the left of any card in the constitution)",
 	"you_propose_replacement": "You may replace one card in the constitution",
 	"you_propose_rearrangement": "You may propose a rearrangement of 2 lines in the constitution, to be accepted if {slot condition} (Cards may be moved arbitrarily, but not added or removed)",
 	
 	"you_perform_many": "You may play however many {kind action}s you wish",
-	"you_perform_return": "You may play an {kind action}. If {slot condition}, return the played cards to your hand (This card, and the {kind condition} do not return)",
 	"player_perform_return": "{slot player} may play an {kind action} without discarding played cards",
 	"player_perform_forced": "{slot player} must play an {kind action}, or discard down to {cards A}",
 	"you_perform_random": "Play an {kind action} from the deck (Draw until you find an {kind action} and enough cards to fill all slots. Each slot is filled using the first drawn card of the appropriate type. Discard the rest of the cards)",
@@ -87,13 +85,12 @@
 	"lock": "{slot condition} [If this card is in the constitution, and you remove any card on the same line, you lose all of your {coins}]",
 	"use_discard": "{slot condition}. Until this is resolved, you may use cards from the discard pile as if they were in your hand",
 
-	"or": "{slot condition} or {slot condition} [When a {kind condition} fails, discard this to retry with another {kind condition} from your hand]",
+	"or": "{slot condition} or {slot condition}",
 	"multiple_attempts": "{slot condition} passes within {number A} attempts",
 	"someone_satisfies": "Someone satisfies {slot condition} (You decide the order to check players)",
 	"has_no_effect": "{slot action} has no effect (Do the action. If any {cards} or {coins} were moved, this fails)",
 	
 	"you_are": "You are {slot player}",
-	"neighbors": "{slot player} neighbors {slot player}",
 	
 	"majority_vote": "Majority vote",
 	"wealth_weighted_vote": "Wealth-weighted vote",
@@ -120,8 +117,6 @@
 	"speaker": "The Speaker",
 	
 	"player_fewest_cards": "Whoever has the fewest cards",
-	"player_most_cards": "Whoever has the most cards",
-
 	"you_or_poorer": "You, or a player you choose with less {coins} than you",
 	
 	"first_draws_condition": "First player to draw a {kind condition} card (Each player, starting from the Speaker, draws {cards 1} until a {kind condition} card is drawn)",
