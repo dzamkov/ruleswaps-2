@@ -23,7 +23,7 @@
 				Prior to the start of the 1st round, each player draws <CardIcon
 					amount={4}
 				/>
-				and collects <CoinIcon amount={20} />. A temporary Speaker is
+				and collects <CoinIcon amount={20} />. A temporary Chair is
 				chosen arbitrarily.
 			</p>
 			<p>
@@ -33,11 +33,11 @@
 				/> at any point
 			</p>
 			<hr />
-			<h2>1. Election of the Speaker</h2>
+			<h2>1. Election of the Chair</h2>
 			<p>
-				The previous Speaker shall select a new Speaker according to <b
+				The previous Chair shall select a new Chair according to <b
 					>Line A</b
-				>. This player becomes the Speaker for the remainder of the
+				>. This player becomes the Chair for the remainder of the
 				round
 			</p>
 			<p class="line">
@@ -47,7 +47,7 @@
 			<hr />
 			<h2>2. Introduction of Business</h2>
 			<p>
-				Everyone draws <CardIcon amount={2} />. The Speaker shall
+				Everyone draws <CardIcon amount={2} />. The Chair shall
 				perform introductory tasks as given by <b>Line B</b> and
 				<b>Line C</b>
 			</p>
@@ -64,7 +64,7 @@
 			<hr />
 			<h2>3. Motions on the Floor</h2>
 			<p>
-				Starting from the Speaker and going clockwise, each player shall
+				Starting from the Chair and going clockwise, each player shall
 				have the opportunity to perform one of the following:
 			</p>
 			<ul>
@@ -93,7 +93,7 @@
 			<hr />
 			<h2>4. Judgment of Victory</h2>
 			<p>
-				The Speaker may chose to select a Nominee according to <b
+				The Chair may chose to select a Nominee according to <b
 					>Line E</b
 				>. If it is round 6 or later, they must do so. Once selected,
 				the Nominee evaluates <b>Line F</b>. If this is satisfied, they

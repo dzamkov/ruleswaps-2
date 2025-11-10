@@ -359,7 +359,7 @@
 		"slots": [],
 		"consts": []
 	},
-	"you_and_speaker_agree": {
+	"you_and_chair_agree": {
 		"count": 1,
 		"kind": "condition",
 		"slots": [],
@@ -470,7 +470,7 @@
 		"slots": [],
 		"consts": [10]
 	},
-	"you_pay_to_speaker": {
+	"you_pay_to_chair": {
 		"count": 1,
 		"kind": "condition",
 		"slots": [],
@@ -482,7 +482,7 @@
 		"slots": [],
 		"consts": [2]
 	},
-	"you_give_to_speaker": {
+	"you_give_to_chair": {
 		"count": 1,
 		"kind": "condition",
 		"slots": [],
@@ -557,7 +557,7 @@
 		"slots": [],
 		"consts": []
 	},
-	"speaker": {
+	"chair": {
 		"count": 1,
 		"kind": "player",
 		"slots": [],

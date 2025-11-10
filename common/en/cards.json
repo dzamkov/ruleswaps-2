@@ -74,7 +74,7 @@
 	"player_decides": "{slot player} decides. Anyone may offer {coins} and {cards} to sway their decision",
 	"wealthiest_decides": "Wealthiest player decides. Anyone may offer {coins} and {cards} to sway their decision",
 	"other_decides": "Another player decides (You choose who)",
-	"you_and_speaker_agree": "You and the Speaker agree",
+	"you_and_chair_agree": "You and the Chair agree",
 
 	"not_gain_coins_and": "You may gain {coins A}. This passes if you decide not to and {slot condition}",
 	"not_draw_cards_and": "You may draw {cards A}. This passes if you decide not to and {slot condition}",
@@ -98,9 +98,9 @@
 	"offer_weighted_vote": "Offer-weighted vote (Everyone secretly selects an outcome and offers an amount of {coins} toward it. Players who get their desired outcome must pay their offered amount)",
 	
 	"you_pay": "You pay {coins A}",
-	"you_pay_to_speaker": "You give {coins A} to the Speaker (Fails if you are the Speaker)",
+	"you_pay_to_chair": "You give {coins A} to the Chair (Fails if you are the Chair)",
 	"you_discard": "You discard {cards A}",
-	"you_give_to_speaker": "You give {cards A} to the Speaker (Fails if you are the Speaker)",
+	"you_give_to_chair": "You give {cards A} to the Chair (Fails if you are the Chair)",
 	"you_reveal": "You reveal your hand",
 	"you_guess": "You correctly guess the number of {kind action} cards in {slot player}'s hand (They must reveal their hand)",
 	"you_have_multiple": "The number of {coins} you have is a multiple of {number A}",
@@ -114,12 +114,12 @@
 	
 	"you": "You",
 	"your_neighbor": "Your neighbor (You decide which)",
-	"speaker": "The Speaker",
+	"chair": "The Chair",
 	
 	"player_fewest_cards": "Whoever has the fewest cards",
 	"you_or_poorer": "You, or a player you choose with less {coins} than you",
 	
-	"first_draws_condition": "First player to draw a {kind condition} card (Each player, starting from the Speaker, draws {cards 1} until a {kind condition} card is drawn)",
+	"first_draws_condition": "First player to draw a {kind condition} card (Each player, starting from the Chair, draws {cards 1} until a {kind condition} card is drawn)",
 	"first_satisfies": "First player who satisfies {slot condition}",
 	"first_agrees": "First player who agrees (You decide the order to consult players. Resolves to you if and only if no one agrees)",
 	"wealthiest_agrees": "Wealthiest player who agrees (or the poorest player if no one agrees)",
